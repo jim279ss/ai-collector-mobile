@@ -429,7 +429,7 @@
       <div>
         <div style="display:flex; align-items:center; gap:6px;">
           <span class="title">AI 知識庫</span>
-          <span class="version-tag">🛡️ 無上限全量防漏 v8.0</span>
+          <span class="version-tag">🛡️ 加密同步版 v9.0</span>
         </div>
       </div>
     </div>
@@ -528,7 +528,7 @@
       </div>
       <input type="text" id="setting-vault-id" class="input-box" placeholder="例如: ff808181a09d98f701a134941a4a52d4">
       <div class="tip-box">
-        採用「ntfy 即時訊息串流 + 輕量索引庫」雙通道同步，手機與電腦雙向直通！
+        建議用電腦側邊欄「設定」裡的 QR Code 配對：掃一次就好，之後收藏內容都會加密。
       </div>
 
       <!-- 模式 2: 自訂 Google Apps Script (選填) -->
@@ -552,6 +552,7 @@
     </div>
   </div>
 
+  <script src="./secure-channel.js"></script>
   <script>
     // 註冊並強制更新 Service Worker
     if ("serviceWorker" in navigator) {
@@ -658,7 +659,7 @@
     }
 
     // ─── 2. 本機防漏雙軌資料庫 (2000 筆無上限級容量 + 歷史救援種子自動合併) ───
-    const RECOVERED_SEED_NOTES = [{"id": "note_1793289791445", "url": "https://www.facebook.com/share/p/1TJS6uupkR/", "title": "[Facebook] NTU Academy for Professional Development 課程與實務分享", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（等待 AI 分析提煉核心重點...）", "aiStatus": "PENDING", "createdAt": "2026/10/30 上午12:03:11"}, {"id": "note_1793266411807", "url": "https://www.facebook.com/share/p/1CjgMJE28Z/", "title": "(20+) Chris Porter - 🚨 This 45K-star GitHub repo is a hands-on course... | Facebook", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "【Facebook 影音內容】（已為您提煉技術方向；分頁已維持開啟並使用專屬副對話）", "aiStatus": "COMPLETED", "createdAt": "2026/10/29 下午5:33:31"}, {"id": "note_1793265927873", "url": "https://www.facebook.com/share/r/1M81FoGeXY/", "title": "[Facebook] AI 自動化與效率工具實戰 Reel 分享 (1M81FoGeXY)", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "【Facebook 影音內容】（已為您提煉技術方向；分頁已維持開啟並使用專屬副對話）", "aiStatus": "COMPLETED", "createdAt": "2026/10/29 下午5:25:27"}, {"id": "note_1793263133539", "url": "https://www.facebook.com/share/r/1Jr9pYGX2f/", "title": "5.1 萬次觀看 · 363 個心情 | 🚨 BREAKING: 60 AI TOOLS YOU NEED TO KNOW IN 2026! 🤯🔥\nFrom writing and images to video, coding, SEO & productivity — this ultimate list has tools for almost every workflow. Save this before you forget it! ⚡\n\n#AITools #AI2026 #AIToolsList #TheAIPlaybook | The AI Playbook", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "🚨 BREAKING: 60 AI TOOLS YOU NEED TO KNOW IN 2026! 🤯🔥 From writing and images to video, coding, SEO & productivity — this ultimate list has tools for almost every workflow. Save this before you forget......", "aiStatus": "COMPLETED", "createdAt": "2026/10/29 下午4:38:53"}, {"id": "note_1793204348709", "url": "https://www.youtube.com/watch?v=YM-6-QhGHgI", "title": "(3480) 從零搞懂 RAG，要搭個人或企業知識庫必學！", "platform": "YouTube", "category": "AI Agent／MCP", "note": "手機分享收藏", "summary": "請為以下 YouTube 影片提供完整繁體中文重點摘要：\n影片標題：(3480) 從零搞懂 RAG，要搭個人或企業知識庫必學！\n影片網址：https://www.youtube.com/watch?v=YM-6-QhGHgI\n\n說明資訊：\n加入我的 Skool，查看完整文章還有提示詞模板：https://www.skool.com/gary-chen\n--\n想幫自己或團隊做一個隨問隨答的第二大腦，或幫 AI Agent 接上專屬知識庫，就會用到 RAG。這支影片用「把 AI 變成巴菲 …\n更多內容\n\n\n字幕內容：\n\n\n【排版規範與編號格式嚴格要求】：\n1. 請採用全局嚴謹的數字階層編號（例如大章節使用【一、】、【二、】或【1.】、【2.】，子重點使用【- 】或【• 】，絕對不要出現大項數字重複從 1. 開始計數的跳號錯誤）。\n2. 請一律使用純文字排版，絕對禁止輸出任何 YouTube 內嵌影片卡片或播放器。\n3. 若引用影片段落，請在重點後方附上標準純文字時間標記，格式統一為：[mm:ss]（例如：[01:53]、[02:24]）。\n4. 整理核心主題、關鍵步驟、洞察與最終結論。...", "aiStatus": "COMPLETED", "createdAt": "2026/10/29 上午12:19:08"}, {"id": "note_1793031636968", "url": "https://www.youtube.com/shorts/haN4HsK1-qI", "title": "(3452) 这个开源项目直接让你的AI智商提升17倍 - YouTube", "platform": "YouTube", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（YouTube 收藏紀錄，可點擊下方「🌐 在分頁開啟並摘要」提取完整重點）", "aiStatus": "COMPLETED", "createdAt": "2026/10/27 上午12:20:36"}, {"id": "note_1792922290275", "url": "https://www.instagram.com/p/De3Ot-UE8oE/?img_index=3&xtok=bG5qcDN5eXEwMDFn", "title": "AI郵報在 Instagram: \"🔥 AI 終於可以跨工具共享記憶了？！\n\n每次從 Claude Code 換到 Codex，都要重新解釋專案背景？之前討論過的需求、修改原因，換個 AI 就全部重來？\n\n騰訊開源 Hy Memory 2.0，其中的 MemHub，就是要解決這個問題！\n\n它能整合 Claude Code、Codex、Cursor 等 AI 工具的工作紀錄，讓不同工具有機會找回：\n\n✅ 專案背景與已確認的需求\n✅ 過去的任務進度\n✅ 程式修改的原因與決策\n\n不過有個重點要注意！\n\n⚠️ 本機優先 ≠ 完全離線\n\n如果使用雲端模型或向量服務，部分資料仍可能傳送到外部，使用前記得確認資料流向。\n\n這次 AI 郵報整理了完整架構、跨工具應用與隱私注意事項。\n\n💬 留言「MemHub」，領取完整文章！\n\n#AI郵報 #MemHub #ClaudeCode #Codex #AI工具 開源AI\"", "platform": "Instagram", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "409 likes, 240 comments - aiposthub 於 October 23, 2026 : \"🔥 AI 終於可以跨工具共享記憶了？！ 每次從 Claude Code 換到 Codex，都要重新解釋專案背景？之前討論過的需求、修改原因，換個 AI 就全部重來？ 騰訊開源 Hy Memory 2.0，其中的 MemHub，就是要解決這個問題！ 它能整合 Claude Code、Codex、Cursor 等 AI 工具的工作紀錄，讓不同工具有機會找回： ✅ 專案背景與已確認的需...", "aiStatus": "COMPLETED", "createdAt": "2026/10/25 下午5:58:10"}, {"id": "note_1792862126702", "url": "https://www.facebook.com/share/r/1HEHcRQqu6/", "title": "[Facebook] AI 實用工作流與工具技巧 Reel (1HEHcRQqu6)", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "【Facebook 影音內容】（已於專屬副對話提煉重點；分頁已維持開啟）", "aiStatus": "COMPLETED", "createdAt": "2026/10/25 上午1:15:26"}, {"id": "note_1792857308463", "url": "https://www.threads.com/share/BAVtGj17qt/", "title": "Threads 上的 zenlifebuilder（@zenlifebuilder）", "platform": "Threads", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "以前念書的時候就很愛玩放置類遊戲。 我喜歡開著, 看角色自己忙來忙去 覺得有種陪伴感 後來上班改成放森林直播。 看老鷹發呆偶爾有熊經過 🐻 最近則是變成看自己的 AI 員工工作 🤖 以前看角色打怪，現在看 Agent 寫 Code。 放置遊戲玩到最後 變成生產力工具 😂...", "aiStatus": "COMPLETED", "createdAt": "2026/10/24 下午11:55:08"}, {"id": "note_1792761620401", "url": "https://www.facebook.com/share/r/1M9CNTirv6/", "title": "[Facebook] AI 技術與開發應用短影音 (1M9CNTirv6)", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "【Facebook 影音內容】（已為您提煉技術方向。若需提取影片逐字稿，可點「🌐 在分頁開啟並摘要」）", "aiStatus": "COMPLETED", "createdAt": "2026/10/23 下午9:20:20"}, {"id": "note_1792726296037", "url": "https://www.instagram.com/reel/DejhBjdlLUt/?dlrf=dG1kZXRjNzVwZjM2", "title": "AI懶人報在 Instagram: \"向量資料庫要被淘汰了？這個開源方案，用 SQLite 就做出 AI 的長期記憶。\n\n騰訊開源的 TencentDB Agent Memory，GitHub 2.9 萬顆星：\n1️⃣ 把對話整理成四層：原始對話、重點事實、專案場景、對你的長期認識\n2️⃣ 記憶連同向量預設都存在 SQLite，不用另外架向量資料庫\n3️⃣ 三步裝好：抓下 repo、填好模型金鑰、跑 start-all；Claude Code 改個網址、選好 agent 就接上，Codex、Hermes 也能接\n最厲害的是：每一層記憶都能打開來看，就算是摘要，也追得回當初的原話。\n\n專案：github.com/TencentCloud/TencentDB-Agent-Memory\n畫面來源：GitHub TencentCloud、TencentDB Agent Memory 官方（github.com/TencentCloud/TencentDB-Agent-Memory）\n\n追蹤 @ai.lanrenbao 看更多，每天帶你看一個值得用的 AI 工具。\n\n#AI工具 #AIAgent #ClaudeCode #開源 #AI懶人報\"", "platform": "Instagram", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "向量資料庫要被淘汰了？這個開源方案，用 SQLite 就做出 AI 的長期記憶。...", "aiStatus": "COMPLETED", "createdAt": "2026/10/23 上午11:31:36"}, {"id": "note_1792725839102", "url": "https://www.instagram.com/reel/Deyt-hJlN-3/?xtok=ZmJwYnFncTNvMG84", "title": "AI懶人報在 Instagram: \"同一個 AI 畫的圖，差這麼多？🤯\n\ndiagram-design 的作者說：模型看得懂內容，缺的是品味。她把品味寫成一套 AI 技能，Claude Code、Codex、Cursor 都能裝。\n\n✦ 一張圖只用一個強調色、細線、不加陰影、對齊格線\n✦ 44 種圖表，每種都有亮色／暗色／雜誌版，連 3D 爆炸圖都有\n✦ 舊的 Mermaid、draw.io 圖丟給它重畫\n✦ 用講的就好，交出一個點兩下就能打開的 HTML 檔\n✦ 給它你的網址，大約一分鐘換成你的品牌配色和字型\n\nGitHub 搜 cathrynlavery/diagram-design（MIT 開源）\n\n追蹤 @ai.lanrenbao 看更多，每天帶你看一個值得用的 AI 工具。\n\n畫面來源：diagram-design 官方（diagramdesign.dev、GitHub README）、GitHub repo 頁（2026/10/15 截圖）、@cathrynlavery（x.com/cathrynlavery/status/2107222360155701709）\n\n#AI工具 #ClaudeCode #資料視覺化 #設計 #AI懶人報\"", "platform": "Instagram", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "57 likes, 0 comments - ai.lanrenbao 於 October 22, 2026 : \"同一個 AI 畫的圖，差這麼多？🤯 diagram-design 的作者說：模型看得懂內容，缺的是品味。她把品味寫成一套 AI 技能，Claude Code、Codex、Cursor 都能裝。 ✦ 一張圖只用一個強調色、細線、不加陰影、對齊格線 ✦ 44 種圖表，每種都有亮色／暗色／雜誌版，連 3D 爆炸圖都有 ✦ 舊的 Mermaid、draw.io 圖丟給它重畫 ✦ 用講的就...", "aiStatus": "COMPLETED", "createdAt": "2026/10/23 上午11:23:59"}, {"id": "note_1792725655888", "url": "https://www.instagram.com/reel/DeicLoFhs5O/?vrfl=cTlscmE2bmN2bGV1", "title": "AI平凡人創業學院在 Instagram: \"留言「品味」，我把這五個 Claude Code 設計工具，再加碼一個，全部傳給你\n你是不是用 Claude Code 做網頁，做出來一看就是 AI 做的？\n這五個裝起來，Claude Code 就從只會寫程式，變成也能幫你顧設計：\n① Taste Skill：從高級的設計參考抓出品味，畫面不再廉價。GitHub 已經將近 9.5 萬顆星\n② Web Design Guidelines：照 Vercel 官方設計規範檢查程式碼，上線前先抓出弱點，連很多人會漏掉的無障礙問題也抓得到\n③ Awesome Design：頂尖網站整理出來的整套設計系統，配色、字型、間距、按鈕全部幫你弄好\n④ Image to Code：丟一張設計參考圖，轉成真的能用的程式碼\n⑤ Playwright CLI：讓 Claude 自己開瀏覽器截圖，在你看到之前就先抓出錯誤\n留言「品味」，五個再加碼一個，全部傳給你\n#ClaudeCode #Claude #AI工具 #網頁設計 #vibecoding\"", "platform": "Instagram", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "留言「品味」，我把這五個 Claude Code 設計工具，再加碼一個，全部傳給你...", "aiStatus": "COMPLETED", "createdAt": "2026/10/23 上午11:20:55"}, {"id": "note_1792725149793", "url": "https://www.instagram.com/reel/DemC7TfD5e3/?vrfl=M2Nwb3hoYXZybTMw", "title": "AI懶人報在 Instagram: \"叫 AI 用原始人的方式說話，token 少一大半 🪨\n\ncaveman 是一個 skill，裝了以後 AI 只講重點、客套話全刪，程式碼和錯誤訊息一個字都不改。Claude Code、Codex 等 30 多種 AI 工具都能用，開源，GitHub 超過 11 萬星。\n\n① 官方範例：同一個修法，63 個 token 變 20 個\n② 安裝：npx skills add JuliusBrussee/caveman -g，打 /caveman 開始、說 stop caveman 恢復\n③ 最強亮點：還能再調強度，打 /ultracave 連文法都省掉，只剩 14 個 token，修法還是同一個\n\n來源：github.com/JuliusBrussee/caveman ・ caveman.so\n\n畫面來源：caveman 官方（GitHub README、官方 BEFORE／AFTER 圖、logo、官網 caveman.so）\ngithub.com/JuliusBrussee/caveman\n\n追蹤 @ai.lanrenbao 看更多，每天帶你看一個值得用的 AI 工具。\n\n#caveman #ClaudeCode #Codex #AI工具 #AI懶人報 #生產力工具\"", "platform": "Instagram", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "叫 AI 用原始人的方式說話，token 少一大半 🪨...", "aiStatus": "COMPLETED", "createdAt": "2026/10/23 上午11:12:29"}, {"id": "note_1792724939073", "url": "https://www.facebook.com/share/v/1RfCCVE3Ht/", "title": "[Facebook] AI 實戰展示影片 (1RfCCVE3Ht)", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "【Facebook 影音內容】（已於專屬副對話提煉重點；分頁已維持開啟）", "aiStatus": "COMPLETED", "createdAt": "2026/10/23 上午11:08:59"}, {"id": "note_1792543628375", "url": "https://www.threads.com/share/_z0LQxswm/", "title": "[Threads] AI 工具與開發者工作流實戰討論 (_z0LQxswm)", "platform": "Threads", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（等待 AI 分析提煉核心重點...）", "aiStatus": "PENDING", "createdAt": "2026/10/21 上午8:47:08"}, {"id": "note_1792475726996", "url": "https://www.instagram.com/reel/DemseS0gJLJ/?rpxt=azlsNHRjZG04Z2Zl", "title": "[Instagram] AI 技術與工作流技巧 Reel (DemseS0gJLJ)", "platform": "Instagram", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（等待 AI 分析提煉核心重點...）", "aiStatus": "PENDING", "createdAt": "2026/10/20 下午1:55:26"}, {"id": "note_1792453114207", "url": "https://www.threads.com/share/BAYBneocaN/", "title": "[Threads] AI 智能體與開發技巧貼文分享 (BAYBneocaN)", "platform": "Threads", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（等待 AI 分析提煉核心重點...）", "aiStatus": "PENDING", "createdAt": "2026/10/20 上午7:38:34"}, {"id": "note_1792140787637", "url": "https://share.google/2jemTRYi7SdwDtqLk", "title": "Anthropic 每日合併程式碼破 3 萬筆，自建版本控制取代 git | 鏈新聞 ABMedia Anthropic 每日合併程式碼破 3 萬筆，自建版本控制取代 git | 鏈新聞 ABMedia", "platform": "網頁文章", "category": "Python／程式開發", "note": "手機分享收藏", "summary": "Anthropic 10 月 13 日在工程部落格公開，公司內部每天合併進程式碼庫的變更，從今年 5 月平均約 2,500 筆，增加到 9 月超過 3 萬筆。寫程式不再是瓶頸，卡住的是原本為人類規模設計的開發基礎設施，於是團隊花五個月自建一套版本控制系統 Scion，把整個單一程式碼庫（monorepo）從 git 完全搬走。 Anthropic 在文中說，寫程式的速度已經不是限制，「瓶頸現在是所有為人類規模打造的開發者基礎設施：版本控制、建置與持續整合」。公司也預期這個成長速度短期內不會放緩，...", "aiStatus": "COMPLETED", "createdAt": "2026/10/16 下午4:53:07"}, {"id": "note_1792130849490", "url": "https://www.facebook.com/share/r/1HtkjHoJzv/", "title": "18 萬次觀看 · 1,947 個心情 | Transforming my bedroom and art with projection mapping💐🦋\n\nSoftware is Dil Studio 👩‍💻\nProjector with Google tv - download the app the project with no hdmi cables! Keep it wireless \n\nIf you want to transform your room comment MAP and I’ll send you the link💬\n\n#projectionmapping #digitalart #immersiveart #creativeprocess #dilmap | Lucinda Dilworth Art", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "Transforming my bedroom and art with projection mapping💐🦋 Software is Dil Studio 👩‍💻 Projector with Google tv - download the app the project with no hdmi cables! Keep it wireless If you want to......", "aiStatus": "COMPLETED", "createdAt": "2026/10/16 下午2:07:29"}, {"id": "note_1792082010352", "url": "https://www.youtube.com/watch?v=r1jHxwwg5tk", "title": "(3315) GitHub 爆紅的 REA 實測，AI 真的能復刻任何軟體？", "platform": "YouTube", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（YouTube 收藏紀錄，可點擊下方「🌐 在分頁開啟並摘要」提取完整重點）", "aiStatus": "COMPLETED", "createdAt": "2026/10/16 上午12:33:30"}, {"id": "note_1792081406123", "url": "https://www.youtube.com/shorts/reU6hFu0gI8", "title": "(3315) Ai也能帮你完成CAD创作的开源项目来了 - YouTube", "platform": "YouTube", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "請為以下文章提供精簡扼要的繁體中文重點摘要：\n文章標題：(3315) Ai也能帮你完成CAD创作的开源项目来了 - YouTube\n文章網址：https://www.youtube.com/shorts/reU6hFu0gI8\n\n內文重點：\nTW\n略過導覽功能\n建立\n9+\n首頁\nShorts\n訂閱內容\n個人中心\n@qingqingwang-d4n\n訂閱\nAi也能帮你完成CAD创作的开源项目来了\n557\n16\n分享\nRemix\n\n【排版與編號規範】：\n1. 請使用一致且正確遞增的數字編號（1.、2.、3.，子項使用 - ），切勿在不同段落間重置編號。\n2. 條列核心要點、論述細節與總結。...", "aiStatus": "COMPLETED", "createdAt": "2026/10/16 上午12:23:26"}, {"id": "note_1791996500099", "url": "https://www.instagram.com/reel/Dd82O8dz0hg/?rpxt=aW0ycHY3ajg3bDlj", "title": "[Instagram] AI 效率工具與實作展示 Reel (Dd82O8dz0hg)", "platform": "Instagram", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（Instagram 收藏紀錄，可點擊下方「🌐 在分頁開啟並摘要」提取完整重點）", "aiStatus": "PENDING", "createdAt": "2026/10/15 上午12:48:19"}, {"id": "note_1791992062077", "url": "https://www.facebook.com/share/p/1H2ewhYcux/", "title": "[Facebook] AI 應用與技術重點貼文分享 (1H2ewhYcux)", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（Facebook 收藏紀錄，可點擊下方「🌐 在分頁開啟並摘要」提取完整重點）", "aiStatus": "PENDING", "createdAt": "2026/10/14 下午11:34:21"}, {"id": "note_1791940082922", "url": "https://www.instagram.com/reel/DeblmWTAPjr/?obrf=MWM1a2NjZ3plaWVkbQ==", "title": "[Instagram] AI 工具與自動化流程 Reel (DeblmWTAPjr)", "platform": "Instagram", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（Instagram 收藏紀錄，可點擊下方「🌐 在分頁開啟並摘要」提取完整重點）", "aiStatus": "COMPLETED", "createdAt": "2026/10/14 上午9:08:02"}, {"id": "note_1791791535454", "url": "https://www.threads.com/@easyanythinghk/post/DeYpsIIgPgA", "title": "[Threads] @easyanythinghk 實用技巧貼文分享", "platform": "Threads", "category": "AI Agent／MCP", "note": "手機分享收藏", "summary": "請為以下文章提供精簡扼要的繁體中文重點摘要：\n文章標題：Threads • 登入\n文章網址：https://www.threads.com/@easyanythinghk/post/DeYpsIIgPgA\n\n內文重點：\nmeng___meng___23 meng___meng___23 meng___meng___23 meng___meng___23 6小時 6小時 6小時 國慶日那天 國慶日那天 197 197 16 16 2 2 jjjiiillljjjiiilll333 jjjiiillljjjiiilll333 jjjiiillljjjiiilll333 jjjiiillljjjiiilll333 10小時 10小時 10小時 아무한테도 안 알려주고 나만 쟁여두려던 거 겨우 푼다... 매일다움 라텍스 요가밴드 이거 진짜 나만 알고 싶었는데 ㅋㅋ 거울 볼 때 얼굴만 신경 썼지 어깨 라인 정리되는 거 실화냐 재고 떨어지기 전에 얼른 장바구니 담아두셈 翻譯 1/2 아무한테도 안 알려주고 나만 쟁여두려던 거 겨우 푼다... 매일다움 라텍스 요가밴...", "aiStatus": "COMPLETED", "createdAt": "2026/10/12 下午3:52:15"}, {"id": "note_1791262936072", "url": "https://gemini.google.com/app/93491f31d00f7db0", "title": "Grow with Google 重點摘要 - Google Gemini", "platform": "網頁文章", "category": "反白摘錄", "note": "手機分享收藏", "summary": "📌 引述內容：\n涵蓋「邁向數位、企業成長、遠距工作、職涯發展、建立事業」5 大主題，區分初級至高級難度，", "aiStatus": "COMPLETED", "createdAt": "2026/10/6 下午1:02:16"}, {"id": "note_1791262845680", "url": "https://www.coursera.org/learn/google-ai-for-app-building?specialization=google-ai&utm_medium=sem&utm_source=gg&utm_campaign=b2c_apac_google-ai_google_ftcof_professional-certificates_cx_dr_bau_gg_sem_pr_s1_en_m_hyb_26-02_x&campaignid=23576170299&adgroupid=198703119786&device=c&keyword=google%20beginner%20coding%20course&matchtype=b&network=g&devicemodel=&creativeid=820661721057&assetgroupid=&targetid=kwd-2494890162947&extensionid=&placement=&gad_source=1&gad_campaignid=23576170299&gbraid=0AAAAADdKX6YsalsxiZZUlhy1xIt8-O2Zm&gclid=CjwKCAjwlY3WBhANEiwApsNrLeqDyQbf1ZVmjakvwt_vNURLLYZpUuP80JuZxOlRtchg2GgwDmqzYxoCXKAQAvD_BwE&isNewUser=true#authMode=signupSuccess", "title": "AI for App Building | Coursera", "platform": "網頁文章", "category": "AI", "note": "手機分享收藏", "summary": "請為以下文章提供精簡扼要的繁體中文重點摘要：\n文章標題：AI for App Building | Coursera\n文章網址：https://www.coursera.org/learn/google-ai-for-app-building?specialization=google-ai&utm_medium=sem&utm_source=gg&utm_campaign=b2c_apac_google-ai_google_ftcof_professional-certificates_cx_dr_bau_gg_sem_pr_s1_en_m_hyb_26-02_x&campaignid=23576170299&adgroupid=198703119786&device=c&keyword=google%20beginner%20coding%20course&matchtype=b&network=g&devicemodel=&creativeid=820661721057&assetgroupid=&targetid=kwd-2494890162947&extensionid=&p...", "aiStatus": "COMPLETED", "createdAt": "2026/10/6 下午1:00:45"}, {"id": "note_123456789", "url": "https://www.facebook.com/share/p/1ai67ECwAN/", "title": "[Facebook] AI 工具與新技術貼文收藏 (1ai67ECwAN)", "platform": "Facebook", "category": "AI 工具與新技術", "note": "手機分享收藏", "summary": "（Facebook 收藏紀錄，可點擊下方「🌐 在分頁開啟並摘要」提取完整重點）", "aiStatus": "PENDING", "createdAt": "2026/10/14 下午7:25:00"}, {"id": "batch_9", "url": "https://www.instagram.com/reel/DdHo6BKv_YD/?mdxt=d2xnMjJjZG9hemZq", "title": "Instagram Reel - 程式開發實用技能", "platform": "Instagram", "category": "Python／程式開發", "note": "使用者手機收藏", "summary": "AI Architecture Lab 在 Instagram: \"This is where GPT-6 ASTRA changes the workflow in architecture. Creating a polished walkthrough directly in Revit is slow and highly manual. But once the Revit model is converted into an interactive Three.js environm...", "aiStatus": "COMPLETED", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_8", "url": "https://www.threads.com/share/_n_9GaDY4/", "title": "Threads - GitHub 7 個開源免費 AI 工具（Hermes、OpenHands、TradingAgents）", "platform": "Threads", "category": "AI Agent／MCP", "note": "手機分享收藏，重點在 Hermes Agent 與 OpenHands", "summary": "GitHub 7個免費開源 AI 工具：1. Hermes+Jev Skills 補上路由與記憶 2. typesafe-ai/skills 決策與工具呼叫 3. OpenHands 自動開發跑指令 4. MoneyPrinterTurbo 影片生成 5. TradingAgents 財報整理 6. LibreChat 統一接各家模型。", "aiStatus": "COMPLETED", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_7", "url": "https://www.instagram.com/reel/DeRKf7Kh4gr/?psln=MzRuZWx2YjhsOWVp", "title": "Instagram Reel - 開發者 AI 工具技巧", "platform": "Instagram", "category": "AI 工具與新技術", "note": "使用者手機收藏", "summary": "（Instagram 貼文，點擊下方「🌐 在分頁開啟並摘要」即可利用已登入畫面完整提取重點）", "aiStatus": "PENDING", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_6", "url": "https://www.instagram.com/reel/DeRRg9qlSvx/?exln=aWRuMXpvd2duaHNq", "title": "Instagram Reel - MCP 外掛與自動化代理", "platform": "Instagram", "category": "AI Agent／MCP", "note": "使用者手機收藏", "summary": "（Instagram 貼文，點擊下方「🌐 在分頁開啟並摘要」即可利用已登入畫面完整提取重點）", "aiStatus": "PENDING", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_5", "url": "https://www.facebook.com/share/r/18YmzZPeKf/", "title": "Facebook Reel - 短影音技術分享", "platform": "Facebook", "category": "AI 工具與新技術", "note": "使用者手機收藏", "summary": "手機收藏內容：手機分享收藏（已送交 AI 對話提煉）", "aiStatus": "COMPLETED", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_4", "url": "https://www.facebook.com/share/v/19bgAE56cK/", "title": "Facebook Video - AI 工作流展示", "platform": "Facebook", "category": "AI 工具與新技術", "note": "使用者手機收藏", "summary": "手機收藏內容：手機分享收藏（已送交 AI 對話提煉）", "aiStatus": "COMPLETED", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_3", "url": "https://www.facebook.com/share/v/1DHkDCV1Jm/", "title": "Facebook Video - AI 自動化與開發實作", "platform": "Facebook", "category": "Python／程式開發", "note": "使用者手機收藏", "summary": "手機收藏內容：手機分享收藏（已送交 AI 對話提煉）", "aiStatus": "COMPLETED", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_2", "url": "https://www.facebook.com/share/p/1ErmPwLSRb/", "title": "Facebook Post - AI 實戰與新工具應用", "platform": "Facebook", "category": "AI 工具與新技術", "note": "使用者手機收藏", "summary": "手機收藏內容：手機分享收藏（已送交 AI 對話提煉）", "aiStatus": "COMPLETED", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_10", "url": "https://www.instagram.com/reel/DeHRneTlV66/?cplk=Zm40cXI2enJwZ3lj", "title": "Instagram Reel - AI 自動化外掛設定", "platform": "Instagram", "category": "AI Agent／MCP", "note": "使用者手機收藏", "summary": "【已送至 AI 對話視窗】請至上方「對話」分頁檢視 Gemini / ChatGPT 的即時結構化分析與分類結果。", "aiStatus": "COMPLETED", "createdAt": "2026/10/12 下午3:42:23"}, {"id": "batch_1", "url": "https://www.instagram.com/reel/DePAJePT3O5/?xtok=MWxoODlicGdyeXQyNg==", "title": "Claude Code / ECC AI 代理工作流設定教學", "platform": "Instagram", "category": "AI Agent／MCP", "note": "使用者手機收藏", "summary": "（Instagram 貼文，點擊下方「🌐 在分頁開啟並摘要」即可利用已登入畫面完整提取重點）", "aiStatus": "PENDING", "createdAt": "2026/10/12 下午3:42:23"}];
+    const RECOVERED_SEED_NOTES = []; // 舊收藏已存在各手機本機，不再寫進公開網頁
 
     function normalizeNoteUrl(u) {
       if (!u) return "";
@@ -795,13 +796,13 @@
       localHistoryList.innerHTML = displayList.map(n => `
         <div class="local-item">
           <div style="display:flex; justify-content:space-between; align-items:center;">
-            <span style="color:#94a3b8; font-size:11px;">[${n.platform || "網頁"}] ${n.category || "未分類"}</span>
+            <span style="color:#94a3b8; font-size:11px;">[${escapeHtml(n.platform || "網頁")}] ${escapeHtml(n.category || "未分類")}</span>
             <span class="status-badge ${n.synced ? "synced" : "pending"}">${n.synced ? "🟢 已上雲端" : "🟡 待補傳"}</span>
           </div>
           <div class="local-item-title">${escapeHtml(n.title || n.url)}</div>
-          <a class="local-item-url" href="${n.url}" target="_blank" rel="noopener">${n.url}</a>
+          <a class="local-item-url" href="${/^https?:/i.test(n.url) ? escapeHtml(n.url) : "#"}" target="_blank" rel="noopener">${escapeHtml(n.url)}</a>
           <div class="local-item-meta">
-            <span>${n.createdAt || "剛剛"}</span>
+            <span>${escapeHtml(n.createdAt || "剛剛")}</span>
             ${n.note ? `<span style="color:#cbd5e1;">備註: ${escapeHtml(n.note)}</span>` : ""}
           </div>
         </div>
@@ -985,6 +986,21 @@
         const targetId = cloudVaultId || DEFAULT_VAULT_ID;
         const targetGas = gasApiUrl || DEFAULT_GAS_URL;
 
+        // 已配對：只走加密通道（自己另外設定的試算表照舊），不再送往公開頻道與備援庫
+        if (SecureChannel.looksSecure(targetId)) {
+          const jobs = [SecureChannel.send(targetId, queue)];
+          if (targetGas !== DEFAULT_GAS_URL) jobs.push(pushToGasSheet(targetGas, queue));
+          const [secureRes] = await Promise.allSettled(jobs);
+          if (secureRes.status !== "fulfilled") throw secureRes.reason;
+          const kept = secureRes.value.oversize;
+          const keptUrls = new Set(kept.map(n => n.url));
+          markLocalNotesSynced(queue.map(q => q.url).filter(u => !keptUrls.has(u)));
+          savePendingQueue(kept);
+          if (kept.length > 0) throw new Error(`有 ${kept.length} 筆網址太長無法傳送`);
+          if (!silent) showBanner("success", `成功將 ${queue.length} 筆收藏加密同步！`);
+          return true;
+        }
+
         const results = await Promise.allSettled([
           pushToGasSheet(targetGas, queue),
           pushToNtfyStream(targetId, queue),
@@ -1022,14 +1038,18 @@
         if (!localNotes || localNotes.length === 0) return 0;
 
         const targetId = cloudVaultId || DEFAULT_VAULT_ID;
-        const topic = getNtfyTopic(targetId);
+        const secure = SecureChannel.looksSecure(targetId);
+        const topic = secure ? (await SecureChannel.derive(targetId)).topic : getNtfyTopic(targetId);
         let cloudUrls = new Set();
 
         if (!forceAll) {
           const pollResp = await fetch(`https://ntfy.sh/${topic}/json?poll=1&since=all`, { cache: "no-store" });
           if (pollResp.ok) {
             const text = await pollResp.text();
-            const lines = text.trim().split("\n").filter(Boolean);
+            if (secure) {
+              (await SecureChannel.readNotes(targetId, text)).forEach(n => cloudUrls.add(normalizeNoteUrl(n.url)));
+            }
+            const lines = secure ? [] : text.trim().split("\n").filter(Boolean);
             for (const line of lines) {
               try {
                 const evt = JSON.parse(line);
@@ -1051,6 +1071,14 @@
           : localNotes.filter(n => n && n.url && !cloudUrls.has(normalizeNoteUrl(n.url)));
 
         if (missingNotes.length === 0) return 0;
+
+        if (secure) {
+          const { oversize } = await SecureChannel.send(targetId, missingNotes);
+          const skip = new Set(oversize.map(n => n.url));
+          const sent = missingNotes.filter(n => !skip.has(n.url));
+          markLocalNotesSynced(sent.map(n => n.url));
+          return sent.length;
+        }
 
         await pushToNtfyStream(targetId, missingNotes);
         markLocalNotesSynced(missingNotes.map(n => n.url));
@@ -1315,23 +1343,33 @@
     btnCloseSettings.addEventListener("click", () => settingsModal.style.display = "none");
 
     btnSaveSettings.addEventListener("click", () => {
-      cloudVaultId = (settingVaultId.value || "").trim() || DEFAULT_VAULT_ID;
+      const typedCode = (settingVaultId.value || "").trim() || DEFAULT_VAULT_ID;
+      if (SecureChannel.looksSecure(typedCode) && !SecureChannel.isValid(typedCode)) {
+        pwaTestMsg.style.display = "block";
+        pwaTestMsg.style.color = "#fecaca";
+        pwaTestMsg.innerText = "❌ 配對碼不正確，請檢查是否打錯。";
+        return;
+      }
+      const codeChanged = typedCode !== cloudVaultId;
+      cloudVaultId = typedCode;
       gasApiUrl = (settingGasUrl.value || "").trim();
       localStorage.setItem("ai_cloud_vault_id", cloudVaultId);
       localStorage.setItem("ai_knowledge_gas_url", gasApiUrl);
       settingsModal.style.display = "none";
       showBanner("success", "雲端設定已儲存！");
-      flushPendingSyncQueue(false);
+      flushPendingSyncQueue(false).then(() => {
+        if (codeChanged) autoBackfillLocalHistoryToCloud(false);
+      });
     });
 
     if (btnGenVaultPwa) {
       btnGenVaultPwa.addEventListener("click", () => {
         if (!confirm("是否產生全新的共同雲端代碼？（電腦端也需要輸入此代碼以保持同步）")) return;
-        const newId = "vault_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+        const newId = SecureChannel.newCode();
         settingVaultId.value = newId;
         pwaTestMsg.style.display = "block";
         pwaTestMsg.style.color = "#a7f3d0";
-        pwaTestMsg.innerText = `✅ 已產生新串流代碼 (${newId})！請點擊「儲存」並填入電腦端。`;
+        pwaTestMsg.innerText = `✅ 已產生新配對碼！請點擊「儲存」並填入電腦端。`;
       });
     }
 
@@ -1345,7 +1383,7 @@
         pwaTestMsg.innerText = "⏳ 正在測試雲端連線...";
 
         try {
-          const topic = getNtfyTopic(testVault);
+          const topic = SecureChannel.looksSecure(testVault) ? (await SecureChannel.derive(testVault)).topic : getNtfyTopic(testVault);
           const [ntfyRes, gasRes] = await Promise.allSettled([
             fetch(`https://ntfy.sh/${topic}/json?poll=1&since=all`).then(r => r.ok ? r.text() : Promise.reject(new Error(`HTTP ${r.status}`))),
             (testGas && testGas.startsWith("http"))
@@ -1419,6 +1457,31 @@
         }
       });
     }
+
+    // 掃描電腦 QR Code 配對（#pair=配對碼；# 後面的內容不會傳到伺服器）
+    function handlePairLink() {
+      const m = window.location.hash.match(/^#pair=(.+)$/);
+      if (!m) return;
+      window.history.replaceState({}, document.title, window.location.pathname + window.location.search);
+      const code = decodeURIComponent(m[1]);
+      if (!SecureChannel.isValid(code)) {
+        showBanner("error", "配對碼不正確，請回電腦重新掃描。");
+        return;
+      }
+      if (SecureChannel.isValid(cloudVaultId) && SecureChannel.format(code) === SecureChannel.format(cloudVaultId)) {
+        showBanner("success", "這支手機已經配對完成，不用再掃。");
+        return;
+      }
+      if (!confirm("要把這支手機和你的電腦配對嗎？\n\n只有在你自己掃描電腦上的 QR Code 時才按確定。")) return;
+      cloudVaultId = SecureChannel.format(code);
+      localStorage.setItem("ai_cloud_vault_id", cloudVaultId);
+      showBanner("success", "配對完成！之後的收藏都會加密傳到電腦。");
+      return true;
+    }
+    window.addEventListener("hashchange", () => {
+      if (handlePairLink()) flushPendingSyncQueue(true).then(() => autoBackfillLocalHistoryToCloud(false));
+    });
+    handlePairLink();
 
     // 初始化啟動
     updatePendingBarUI();

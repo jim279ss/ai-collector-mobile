@@ -1,8 +1,9 @@
-// AI 知識庫 PWA Service Worker (v8 - 防漏儲存加固 + 雙引擎串流)
-const CACHE_NAME = "ai-collector-v8";
+// AI 知識庫 PWA Service Worker (v9 - 加密同步)
+const CACHE_NAME = "ai-collector-v9";
 const ASSETS = [
   "./",
   "./index.html",
+  "./secure-channel.js",
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png"
